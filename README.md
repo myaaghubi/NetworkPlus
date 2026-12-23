@@ -1,3 +1,10 @@
+![Static Badge](https://img.shields.io/badge/.Net-4.5-blue) 
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/myaaghubi/NetworkPlus?color=purpol) 
+![Static Badge](https://img.shields.io/badge/License-Free-blue) 
+![GitHub file size in bytes](https://img.shields.io/github/size/myaaghubi/NetworkPlus/NetworkPlus.exe)
+![[VirusTotalSafe](https://www.virustotal.com/gui/file/10063b922ede4eb6f9f991cf9be5967e62a8adca6266a195917de27d8d7d627c)](https://img.shields.io/badge/VirusTotal-Safe-green)
+
+
 # NetworkPlus
 
 Network+ is a free, lightweight, and handy network tool for Windows that provides a collection of useful networking utilities. 
